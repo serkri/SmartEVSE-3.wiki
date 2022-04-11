@@ -13,12 +13,7 @@ Note: The flow and calculation can be altered to change this behaviour (e.g. giv
      - HTTP Request: Redirect the hostname/ip to your Smart-EVSE
      - Battery Charge/Discharge: The entity containing battery charge data in WATT (Positive: Charging, Negative: Discharging)
      - Battery Level: Battery percentage (0-100%)
-     - Voltage: This is a HASS sensor to get the actual voltage to calculate the amperage properly (See code snipper below)
-     - Battery Reserve: A helper sensor can be setup to give the home battery a minimum ampere as priority solar charge
-![image](https://user-images.githubusercontent.com/36994651/162729117-03e8cd3b-96ea-47bc-a7dd-ff3f918b238c.png)
-
-
-### Voltage Sensor Example (Huawei SUN2000):
+     - Voltage: This is a HASS sensor to get the actual voltage to calculate the amperage properly:
 ```
 energy_voltage:
     friendly_name: "Energy average voltage"
@@ -29,4 +24,6 @@ energy_voltage:
 
     {{ ( (F1_V + F2_V + F3_V ) / 3) | round(0, 'ceil') }}
 ```
+     - Battery Reserve: A helper sensor can be setup to give the home battery a minimum ampere as priority solar charge
+![image](https://user-images.githubusercontent.com/36994651/162729117-03e8cd3b-96ea-47bc-a7dd-ff3f918b238c.png)
 

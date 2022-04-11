@@ -1,4 +1,4 @@
-# Home Assistant - Battery Integration
+# 1.1 Home Assistant - Battery Integration
 ### Prerequisites
 - Smart-EVSE with firmware v1.2.0-serkri-v3 or higher
     - WiFi enabled and working

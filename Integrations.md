@@ -8,7 +8,7 @@
 ### Installation
 Note: This is an installation that will prioritise a configurable amperage to the home battery
 Note: The flow and calculation can be altered to change this behaviour (e.g. give full solar to EV first or home battery)
-- Import Node-RED flow
+- Import Node-RED flow: https://github.com/serkri/SmartEVSE-3/blob/master/integrations/home-assistant/HASS-Node-RED.json
 ![image](https://user-images.githubusercontent.com/36994651/162726905-2c1d0b32-eb29-442a-a3f6-6177a3afbd08.png)
 - Change entities in the red boxes
      - HTTP Request: Redirect the hostname/ip to your Smart-EVSE

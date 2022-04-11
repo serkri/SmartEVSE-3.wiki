@@ -1,3 +1,4 @@
+```
 rest:
   - authentication: basic
     username: "guest"
@@ -21,3 +22,4 @@ rest:
       - name: "smart-evse-connected"
         value_template: "{{ value_json['evse']['connected'] }}"
         device_class: plug
+```
